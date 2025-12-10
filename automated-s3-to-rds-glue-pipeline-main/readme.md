@@ -296,8 +296,8 @@ This pipeline is **packaged as a Dockerized Python application**, allowing you t
 ---
 ## 👨‍💻 Author
 
-**Kishor Borse**  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/kishorborse/)
+**Dhanashri Mahajan**  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/dhanashri-mahajan-74a93b298/)
 
 ---
 
